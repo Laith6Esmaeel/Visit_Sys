@@ -83,7 +83,7 @@ class VisitStatusHistoryResource extends Resource
                                 }
                             )
                             ->searchable()
-                            ->preload()
+                       //     ->preload()
                             ->required(),
 
                         Select::make('employee_id')
@@ -102,7 +102,7 @@ class VisitStatusHistoryResource extends Resource
                             )
                             ->default(fn () => auth()->user()?->employee_id)
                             ->searchable()
-                            ->preload()
+                       //     ->preload()
                             ->required(),
 
                         Select::make('status')
@@ -174,7 +174,7 @@ class VisitStatusHistoryResource extends Resource
                         }
                     )
                     ->searchable()
-                    ->preload(),
+                 //   ->preload(),
             ])
             ->recordActions([
                 EditAction::make(),

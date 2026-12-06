@@ -51,7 +51,7 @@
         .badge-num {
             display: inline-block;
             background: #000;
-            color: #fff;
+            color: #ebe3e3e8;
             padding: 2px 10px;
             border-radius: 4px;
             font-size: 13px;

@@ -79,7 +79,6 @@ class RoomResource extends Resource
                                 }
                             )
                             ->searchable()
-                            ->preload()
                             ->required(),
                         TextInput::make('room_number')
                             ->label(__('Room Number'))
@@ -130,7 +129,6 @@ class RoomResource extends Resource
                         }
                     )
                     ->searchable()
-                    ->preload(),
             ])
             ->recordActions([
                 EditAction::make(),

@@ -97,7 +97,7 @@ class VisitRecordResource extends Resource
                             ->label(__('Directorate'))
                             ->relationship('directorate', 'name')
                             ->searchable()
-                            ->preload()
+                       //     ->preload()
                             ->live()
                             ->afterStateUpdated(fn(Set $set) => $set('room_id', null))
                             ->required(),
@@ -114,7 +114,7 @@ class VisitRecordResource extends Resource
                                     ->pluck('room_number', 'id');
                             })
                             ->searchable()
-                            ->preload()
+                         //   ->preload()
                             ->required(),
 
                         TextInput::make('visit_reason')

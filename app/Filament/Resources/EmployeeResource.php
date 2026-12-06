@@ -91,7 +91,6 @@ class EmployeeResource extends Resource
                             )
                             ->getOptionLabelFromRecordUsing(fn ($record) => "{$record->room_number} — {$record->department?->name}")
                             ->searchable()
-                            ->preload()
                             ->required(),
                     ]),
             ]);
@@ -143,7 +142,6 @@ class EmployeeResource extends Resource
                         }
                     )
                     ->searchable()
-                    ->preload(),
             ])
             ->recordActions([
                 EditAction::make(),

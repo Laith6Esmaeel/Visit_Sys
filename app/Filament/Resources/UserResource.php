@@ -93,7 +93,6 @@ class UserResource extends Resource
                             ->label(__('Directorate'))
                             ->relationship('directorate', 'name')
                             ->searchable()
-                            ->preload()
                             ->nullable(),
 
                         Select::make('roles')

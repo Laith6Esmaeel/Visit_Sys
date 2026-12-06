@@ -68,7 +68,6 @@ class DepartmentResource extends Resource
                             ->disabled(fn () => auth()->user()?->hasRole('directorate_manager') && ! auth()->user()?->hasRole('super_admin'))
                             ->dehydrated()
                             ->searchable()
-                            ->preload()
                             ->required(),
                         TextInput::make('name')
                             ->label(__('Department Name'))
@@ -110,8 +109,7 @@ class DepartmentResource extends Resource
                     ->label(__('Directorate'))
                     ->relationship('directorate', 'name')
                     ->visible(fn () => auth()->user()?->hasRole('super_admin'))
-                    ->searchable()
-                    ->preload(),
+                    ->searchable(),
             ])
             ->recordActions([
                 EditAction::make(),
