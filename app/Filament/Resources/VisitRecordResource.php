@@ -229,9 +229,16 @@ class VisitRecordResource extends Resource
     }
 
     //n+1
+// public static function getEloquentQuery(): \Illuminate\Database\Eloquent\Builder
+// {
+//     return parent::getEloquentQuery()
+//         ->with(['visitor', 'directorate', 'room.department']);
+// }
+
 public static function getEloquentQuery(): \Illuminate\Database\Eloquent\Builder
 {
     return parent::getEloquentQuery()
+        ->whereNull('archived_at')
         ->with(['visitor', 'directorate', 'room.department']);
 }
     public static function getPages(): array

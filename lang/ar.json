@@ -114,6 +114,13 @@
 "Click inside the field below and scan the barcode on the back of the ID card": "اضغط داخل الحقل أدناه ثم وجّه قارئ الباركود نحو ظهر الهوية",
 "Scan ID Barcode Here": "مرّر باركود الهوية هنا",
 "Ready to scan...": "جاهز للمسح...",
-"ID Card scanned successfully": "تم قراءة بيانات الهوية وتعبئة الحقول بنجاح"
+"ID Card scanned successfully": "تم قراءة بيانات الهوية وتعبئة الحقول بنجاح",
+"Yearly Archives": "الأرشيف السنوي للزيارات",
+"Archive Year Now": "أرشفة سنة الآن",
+"Archive process completed": "اكتملت عملية الأرشفة",
+"No archive files generated yet.": "لا توجد ملفات أرشيف مولّدة بعد.",
+"File Name": "اسم الملف",
+"Size": "الحجم",
+"Download": "تحميل"
 
 }

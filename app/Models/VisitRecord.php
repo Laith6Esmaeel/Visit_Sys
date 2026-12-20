@@ -21,6 +21,7 @@ class VisitRecord extends Model
         'badge_number',
         'visitor_type',
         'current_status',
+        'archived_at',
         'check_in',
         'check_out',
         'notes',
@@ -30,6 +31,7 @@ class VisitRecord extends Model
     {
         return [
             'current_status' => VisitStatus::class,
+            'archived_at' => 'datetime',
             'check_in' => 'datetime',
             'check_out' => 'datetime',
         ];
